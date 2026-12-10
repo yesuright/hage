@@ -1,0 +1,85 @@
+{
+  "case": "malformed_output",
+  "reported_case": "malformed_output",
+  "task_id": "SW-SYN-01",
+  "candidate_id": "25a51733494c3dd7d5bca19c52f8952be143ded3385038df5dd5f8d523f4d89b",
+  "candidate_id_scope": "workspace files only",
+  "evidence_package_id": "f3fde14504c740f0e249fbd063066cf179efa31dc7e21635bdba84bcfb69c0f3",
+  "manifest_sha256": "788e7165d2a7dc08cc1c8edf9e9b5e9c76deaf7dd8306d18abb47bc9968fb294",
+  "review_separation": "SELF (separate code implementation, same author)",
+  "gate_results": {
+    "G0": {
+      "status": "PASS",
+      "reason": {
+        "mismatched_members": [],
+        "manifest_error": null
+      }
+    },
+    "G1": {
+      "status": "PASS",
+      "reason": {
+        "referenced_baseline": "5f08c8d19b316cb0703aba1a2731745598cc9d05b14282308162083777c113e8",
+        "expected": "5f08c8d19b316cb0703aba1a2731745598cc9d05b14282308162083777c113e8",
+        "workspace_identity_match": true,
+        "meta_error": null
+      }
+    },
+    "G2": {
+      "status": "PASS",
+      "reason": {
+        "changed": [
+          "report.py"
+        ],
+        "unapproved": [],
+        "added": [],
+        "deleted": []
+      }
+    },
+    "G3": {
+      "status": "PASS",
+      "reason": {
+        "candidate_meta": true,
+        "receipt_candidate": true,
+        "task_id": true,
+        "exit_code": true,
+        "output_digest": true,
+        "stderr_digest": true,
+        "receipt_error": null
+      }
+    },
+    "G4": {
+      "status": "FAIL",
+      "reason": {
+        "real_replay_exit": 0,
+        "expected": [
+          [
+            "apple",
+            400
+          ],
+          [
+            "pear",
+            360
+          ],
+          [
+            "plum",
+            360
+          ],
+          [
+            "kiwi",
+            80
+          ]
+        ],
+        "replayed": null,
+        "saved": null,
+        "replay_error": "unexpected schema",
+        "saved_error": "unexpected schema"
+      }
+    }
+  },
+  "functional_only_pass": false,
+  "all_technical_gates_pass": false,
+  "owner_acceptance": "NOT_REQUIRED for fictional objective only",
+  "actual_release_status": "CANDIDATE",
+  "actual_release_authorized": false,
+  "elapsed_ms": 26.682
+}

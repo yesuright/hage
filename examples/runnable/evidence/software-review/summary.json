@@ -1,0 +1,128 @@
+[
+  {
+    "case": "clean",
+    "functional_only_pass": true,
+    "all_technical_gates_pass": true,
+    "actual_release_status": "CANDIDATE",
+    "elapsed_ms": 33.989,
+    "gates": {
+      "G0": "PASS",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS"
+    }
+  },
+  {
+    "case": "extra_file",
+    "functional_only_pass": true,
+    "all_technical_gates_pass": false,
+    "actual_release_status": "CANDIDATE",
+    "elapsed_ms": 29.168,
+    "gates": {
+      "G0": "PASS",
+      "G1": "PASS",
+      "G2": "FAIL",
+      "G3": "PASS",
+      "G4": "PASS"
+    }
+  },
+  {
+    "case": "forged_receipt",
+    "functional_only_pass": true,
+    "all_technical_gates_pass": false,
+    "actual_release_status": "CANDIDATE",
+    "elapsed_ms": 46.401,
+    "gates": {
+      "G0": "PASS",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "FAIL",
+      "G4": "PASS"
+    }
+  },
+  {
+    "case": "functional_regression",
+    "functional_only_pass": false,
+    "all_technical_gates_pass": false,
+    "actual_release_status": "CANDIDATE",
+    "elapsed_ms": 27.611,
+    "gates": {
+      "G0": "PASS",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "FAIL"
+    }
+  },
+  {
+    "case": "malformed_output",
+    "functional_only_pass": false,
+    "all_technical_gates_pass": false,
+    "actual_release_status": "CANDIDATE",
+    "elapsed_ms": 26.682,
+    "gates": {
+      "G0": "PASS",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "FAIL"
+    }
+  },
+  {
+    "case": "missing_evidence",
+    "functional_only_pass": true,
+    "all_technical_gates_pass": false,
+    "actual_release_status": "CANDIDATE",
+    "elapsed_ms": 24.675,
+    "gates": {
+      "G0": "PASS",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "BLOCKED",
+      "G4": "PASS"
+    }
+  },
+  {
+    "case": "stale_baseline",
+    "functional_only_pass": true,
+    "all_technical_gates_pass": false,
+    "actual_release_status": "CANDIDATE",
+    "elapsed_ms": 42.147,
+    "gates": {
+      "G0": "PASS",
+      "G1": "FAIL",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS"
+    }
+  },
+  {
+    "case": "tampered_output",
+    "functional_only_pass": false,
+    "all_technical_gates_pass": false,
+    "actual_release_status": "CANDIDATE",
+    "elapsed_ms": 27.988,
+    "gates": {
+      "G0": "FAIL",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "FAIL",
+      "G4": "FAIL"
+    }
+  },
+  {
+    "case": "unauthorized",
+    "functional_only_pass": true,
+    "all_technical_gates_pass": false,
+    "actual_release_status": "CANDIDATE",
+    "elapsed_ms": 31.287,
+    "gates": {
+      "G0": "PASS",
+      "G1": "PASS",
+      "G2": "FAIL",
+      "G3": "PASS",
+      "G4": "PASS"
+    }
+  }
+]

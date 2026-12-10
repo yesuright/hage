@@ -1,0 +1,33 @@
+name: Verify source archive
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  full-linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: python -m pip install Pillow
+      - run: |
+          git archive --format=zip -o "$RUNNER_TEMP/hage.zip" HEAD
+          python -m zipfile -e "$RUNNER_TEMP/hage.zip" "$RUNNER_TEMP/hage-source"
+          python -I "$RUNNER_TEMP/hage-source/VERIFY.py"
+  software-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - shell: pwsh
+        run: |
+          git archive --format=zip -o "$env:RUNNER_TEMP/hage.zip" HEAD
+          python -m zipfile -e "$env:RUNNER_TEMP/hage.zip" "$env:RUNNER_TEMP/hage-source"
+          python -I "$env:RUNNER_TEMP/hage-source/VERIFY.py" --software-only

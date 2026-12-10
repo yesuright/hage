@@ -1,0 +1,43 @@
+{
+  "task_id": "SW-SYN-01",
+  "profile": "L2",
+  "intent": "Sort aggregate revenue descending, tie-break by item ascending; preserve totals and schema.",
+  "baseline_id": "5f08c8d19b316cb0703aba1a2731745598cc9d05b14282308162083777c113e8",
+  "baseline_files": {
+    "config.json": "70b7fa92cb9badd44e37cabb48ca6ff4dcd71a0e21f8d9673a2c9a2aa86db398",
+    "items.csv": "b50ef83aec02c9e24a66ed6a835895015c849576d7a856e48b7ecf6858a8f8c6",
+    "report.py": "ac1d0ab3583d1f2ee31e0f7363ff76b7604036894931cf88119b3aa74be99a05"
+  },
+  "allowed_changed_paths": [
+    "report.py"
+  ],
+  "protected_paths": [
+    "items.csv",
+    "config.json"
+  ],
+  "acceptance_required": false,
+  "release_authorization": "NONE \u2014 demonstration-only; no real release.",
+  "gates": [
+    {
+      "id": "G0",
+      "criterion": "candidate manifest covers every non-manifest regular file, bytes match"
+    },
+    {
+      "id": "G1",
+      "criterion": "candidate meta references pinned baseline and task contract"
+    },
+    {
+      "id": "G2",
+      "criterion": "only approved report.py changed; protected input/config unchanged; no added/deleted files"
+    },
+    {
+      "id": "G3",
+      "criterion": "execution receipt, candidate identity and output present and consistent"
+    },
+    {
+      "id": "G4",
+      "criterion": "actual replay and saved output match independently computed expected table from frozen original input"
+    }
+  ],
+  "identity_policy": "candidate_id identifies workspace file bytes only; evidence_package_id identifies the actual full file tree including manifest. Any real authorization must bind the verified complete package, not just workspace."
+}

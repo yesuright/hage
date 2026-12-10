@@ -1,0 +1,13 @@
+{
+  "candidate_id": "25a51733494c3dd7d5bca19c52f8952be143ded3385038df5dd5f8d523f4d89b",
+  "command": [
+    "python",
+    "-I",
+    "report.py"
+  ],
+  "exit_code": 0,
+  "output_sha256": "0ffba4cdcc05e5742e9f824d56dbdab9a82b6a9fd6d6f0747e4a3fca7d52612f",
+  "python_version": "3.12.16",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "task_id": "SW-SYN-01"
+}

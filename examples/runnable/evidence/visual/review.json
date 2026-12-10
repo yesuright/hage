@@ -1,0 +1,47 @@
+{
+  "review_separation": "SELF (separate decode check implementation, same author)",
+  "technical_criterion_scope": "frame count, duration, endpoints, bounds, step and decoded correspondence only",
+  "owner_quality_criterion": "natural-looking movement; absolute acceptance not evaluated by this technical review; consult separate artifact-bound human observations",
+  "actual_release_authority": "NONE",
+  "ffprobe": {
+    "width": 960,
+    "height": 400,
+    "avg_frame_rate": "24/1",
+    "duration": "6.000000",
+    "nb_read_frames": "144"
+  },
+  "candidates": {
+    "A": {
+      "gates": {
+        "G0_duration_decode": "PASS",
+        "G1_start_end": "PASS",
+        "G2_bounds_steps": "PASS",
+        "G3_render_trajectory": "PASS"
+      },
+      "decoded_frames": 144,
+      "duration_seconds": 6.0,
+      "max_pixel_error": 0.9474,
+      "max_planned_step_px": 3.8947,
+      "max_measured_step_px": 4.0,
+      "technical_pass": true,
+      "owner_acceptance": "PENDING",
+      "release_status": "CANDIDATE"
+    },
+    "B": {
+      "gates": {
+        "G0_duration_decode": "PASS",
+        "G1_start_end": "PASS",
+        "G2_bounds_steps": "PASS",
+        "G3_render_trajectory": "PASS"
+      },
+      "decoded_frames": 144,
+      "duration_seconds": 6.0,
+      "max_pixel_error": 0.9958,
+      "max_planned_step_px": 7.3021,
+      "max_measured_step_px": 8.0,
+      "technical_pass": true,
+      "owner_acceptance": "PENDING",
+      "release_status": "CANDIDATE"
+    }
+  }
+}

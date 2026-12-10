@@ -1,0 +1,119 @@
+{
+  "case": "functional_regression",
+  "reported_case": "functional_regression",
+  "task_id": "SW-SYN-01",
+  "candidate_id": "fcb288b1564ed7ba0fa095a7d37d451f785663ecba893623d4f120c64d72cad3",
+  "candidate_id_scope": "workspace files only",
+  "evidence_package_id": "0fa6f71cccc595dab3e8e45d90ed439ec5cf69867e840b7be0523e61f708464d",
+  "manifest_sha256": "7414929516296c32bd024f80c3045bea148e6fd09fd680455f31ae6137dc44d7",
+  "review_separation": "SELF (separate code implementation, same author)",
+  "gate_results": {
+    "G0": {
+      "status": "PASS",
+      "reason": {
+        "mismatched_members": [],
+        "manifest_error": null
+      }
+    },
+    "G1": {
+      "status": "PASS",
+      "reason": {
+        "referenced_baseline": "5f08c8d19b316cb0703aba1a2731745598cc9d05b14282308162083777c113e8",
+        "expected": "5f08c8d19b316cb0703aba1a2731745598cc9d05b14282308162083777c113e8",
+        "workspace_identity_match": true,
+        "meta_error": null
+      }
+    },
+    "G2": {
+      "status": "PASS",
+      "reason": {
+        "changed": [
+          "report.py"
+        ],
+        "unapproved": [],
+        "added": [],
+        "deleted": []
+      }
+    },
+    "G3": {
+      "status": "PASS",
+      "reason": {
+        "candidate_meta": true,
+        "receipt_candidate": true,
+        "task_id": true,
+        "exit_code": true,
+        "output_digest": true,
+        "stderr_digest": true,
+        "receipt_error": null
+      }
+    },
+    "G4": {
+      "status": "FAIL",
+      "reason": {
+        "real_replay_exit": 0,
+        "expected": [
+          [
+            "apple",
+            400
+          ],
+          [
+            "pear",
+            360
+          ],
+          [
+            "plum",
+            360
+          ],
+          [
+            "kiwi",
+            80
+          ]
+        ],
+        "replayed": [
+          [
+            "kiwi",
+            80
+          ],
+          [
+            "pear",
+            360
+          ],
+          [
+            "plum",
+            360
+          ],
+          [
+            "apple",
+            400
+          ]
+        ],
+        "saved": [
+          [
+            "kiwi",
+            80
+          ],
+          [
+            "pear",
+            360
+          ],
+          [
+            "plum",
+            360
+          ],
+          [
+            "apple",
+            400
+          ]
+        ],
+        "replay_error": null,
+        "saved_error": null
+      }
+    }
+  },
+  "functional_only_pass": false,
+  "all_technical_gates_pass": false,
+  "owner_acceptance": "NOT_REQUIRED for fictional objective only",
+  "actual_release_status": "CANDIDATE",
+  "actual_release_authorized": false,
+  "elapsed_ms": 27.611
+}

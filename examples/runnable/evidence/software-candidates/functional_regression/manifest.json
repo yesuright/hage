@@ -1,0 +1,9 @@
+{
+  "evidence/output.csv": "16aa7b3284a8e26c29cb2e70bb93d4d0494769a21a7dcccea20f38c0b8656cd7",
+  "evidence/receipt.json": "b6c3677a5b809c5b065c8f159cd34ed49d16f68503c7b0e44549894c2d42388d",
+  "evidence/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "meta.json": "97a86de41f3bcb3c777b5894bd99c5682ca860ee949d44e9d7f5e3d1cc5f408e",
+  "workspace/config.json": "70b7fa92cb9badd44e37cabb48ca6ff4dcd71a0e21f8d9673a2c9a2aa86db398",
+  "workspace/items.csv": "b50ef83aec02c9e24a66ed6a835895015c849576d7a856e48b7ecf6858a8f8c6",
+  "workspace/report.py": "8c0212ea05a712e570af48bf93f2c4d346814b67e80f0cd377f26b87d79155a6"
+}
